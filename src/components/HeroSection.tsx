@@ -117,7 +117,7 @@ export const HeroSection = () => {
           <div className="space-y-8">
             <h1 className="text-6xl lg:text-8xl font-bold text-white leading-tight tracking-tight">
               Grow your <span className="hero-highlight">SEO</span><br />
-              while you sleep
+              while you sleep!
             </h1>
             
             <p className="text-lg lg:text-xl text-gray-400 leading-relaxed max-w-2xl mx-auto font-light">
